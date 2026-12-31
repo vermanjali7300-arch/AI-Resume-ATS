@@ -30,4 +30,4 @@ ATS_SCORER/
 └── .env.example          Template for environment variables
 
 
-ter notebooks/` and `ml model/` are for experimentation and aren't required to run the app.
+
