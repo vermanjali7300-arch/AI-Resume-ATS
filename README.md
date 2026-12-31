@@ -28,6 +28,6 @@ ATS_SCORER/
 ├── ml model/             Exported ML artifacts
 ├── requirements.txt      Combined backend + frontend dependencies
 └── .env.example          Template for environment variables
-```
+
 
 ter notebooks/` and `ml model/` are for experimentation and aren't required to run the app.
