@@ -17,6 +17,13 @@ A web app that scores how well a resume matches a job description and returns ac
 - **LLM:** Groq API (Llama 3)
 - **Auth + Database:** Supabase (email/password and Google OAuth)
 - **PDF report export:** WeasyPrint + Jinja2
+  ## 🚀 Live Demo
+
+Try the application here:
+
+👉 [AI Resume ATS – Live Application](https://ai-resume-ats-kxxwmx3zoyhrernqpdeqzt.streamlit.app/)
+
+📂 [View Source Code on GitHub](https://github.com/vermanjali7300-arch/AI-Resume-ATS)
 
 ## Project structure
 
@@ -28,6 +35,4 @@ ATS_SCORER/
 ├── ml model/             Exported ML artifacts
 ├── requirements.txt      Combined backend + frontend dependencies
 └── .env.example          Template for environment variables
-
-
 
